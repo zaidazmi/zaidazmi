@@ -2,6 +2,8 @@
 
 ### Product · AI · Startups
 
+[![GitRanks contributor rank](https://gitranks.com/badge/user/zaidazmi/rank.svg?by=contributions)](https://gitranks.com/profile/zaidazmi)
+
 [![X](https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ZaidAzmi) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaidazmi/)
 
 **12 years** building products, mostly as a founder or first PM hire. Founded **[KahaniBox](https://www.f6s.com/company/kahanibox#apps)** — **2.5M+ users**, **$1M raised**, top-1% daily engagement. Launched 0→1 products in **5 countries** across mobility, gaming, and e-commerce. Currently obsessed with orchestrating AI agents to ship and improve products.
