@@ -1,8 +1,8 @@
-# Hi, I'm Zaid 👋
+# Hi, I'm Zaid 👋   
 
 ### Product · AI · Startups
 
-[![GitRanks contributor rank](https://gitranks.com/badge/user/zaidazmi/rank.svg?by=contributions)](https://gitranks.com/profile/zaidazmi)
+
 
 [![X](https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ZaidAzmi) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaidazmi/)
 
@@ -20,3 +20,5 @@
 
 - **[Noteo](https://apps.apple.com/in/app/ai-note-taker-noteo/id6752323774)** — AI note-taker that records, transcribes, and summarizes
 - **[Lofto](https://apps.apple.com/in/app/lofto-ai-interior-design/id6751567888)** — AI interior design from a photo
+
+[![GitRanks contributor rank](https://gitranks.com/badge/user/zaidazmi/rank.svg?by=contributions)](https://gitranks.com/profile/zaidazmi)
