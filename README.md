@@ -8,7 +8,6 @@
 
 **Open source**
 
-- **[CitaYa](https://github.com/zaidazmi/CitaYa)** — Automates finding and booking Spanish immigration appointments
 - **[GRIT](https://github.com/zaidazmi/GRIT)** — Spec → Test → Build → Review → Harden → Ship. Quality loop for AI-generated code
 - **[polyteller](https://github.com/zaidazmi/polyteller)** — Chrome extension for Polymarket traders: countdowns, reminders, trade confirmations
 - **[asa-copilot](https://github.com/zaidazmi/asa-copilot)** — Apple Search Ads automation: campaigns, bids, keywords, reporting from the CLI
